@@ -1,0 +1,13 @@
+name = "lueckenproduktion"
+compatibility_date = "2026-12-29"
+
+# Optional: eigene Domain direkt über diese Datei verbinden.
+# Nur aktivieren, wenn lueckenproduktion.de als aktive Zone bei Cloudflare liegt
+# (Nameserver zeigen auf Cloudflare) und für diese Hostnamen kein CNAME-Eintrag existiert.
+# routes = [
+#   { pattern = "lueckenproduktion.de", custom_domain = true },
+#   { pattern = "www.lueckenproduktion.de", custom_domain = true }
+# ]
+
+[assets]
+directory = "./public"
